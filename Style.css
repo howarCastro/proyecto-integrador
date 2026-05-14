@@ -1,0 +1,114 @@
+h1{
+    color: #c4a90d;
+    font-size: 50px;
+    text-align: center;
+    margin-top: 20px;
+}
+p{
+    color: #c4a90d;
+    font-size: 18px;
+    text-align: center;
+    margin-top: -30px;
+}
+body{
+    background-color: black;
+   
+}
+
+section{
+    color: #c4a90d;
+    font-size: 20px;
+    margin: 20px auto;
+    width: 80%;
+    background-color: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+}
+h2{
+    color: #c4a90d;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+ul{
+   display: inline-block;
+   text-align: center;
+    margin: 0;
+    padding: 0;
+
+}
+li{
+    color: #c4a90d;
+    font-size: 18px;
+    list-style-type: none; 
+    font-weight: bold;
+}
+.inline-block {
+    display: inline-block;
+    margin: 50px;
+}
+.cartelera{
+    background-color: #343232;
+    padding: 20px;
+    border-radius: 10px;
+}
+.barra-registro {
+    background-color:  rgba(26, 26, 26, 0.9); 
+    padding: 10px 20px;
+    border-bottom: 2px solid #FFD700; 
+    display: flex;
+    justify-content: center; 
+   
+
+}
+.formulario-horizontal input.input-corto {
+    width: 70px;
+    text-align: center; 
+}
+
+.formulario-horizontal {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;       
+    align-items: center;
+}
+
+.formulario-horizontal input {
+    background: #333;
+    border: 1px solid #444;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    outline: none;
+    
+}
+
+.formulario-horizontal input:focus {
+    border-color: #FFD700;
+}
+
+.formulario-horizontal button {
+    background-color: #FFD700;
+    color: black;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.formulario-horizontal button:hover {
+    background-color: #fff; 
+}
+
+.poster-pelicula {
+    display: block;
+    border-radius: 10px;
+    width: 200px;
+    height: 250px;
+}
+
+a {
+    color: #FFD700;
+    text-decoration: none;
+}
